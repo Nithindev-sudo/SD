@@ -29,7 +29,6 @@ st.write("Step 1: Streamlit app is running successfully ✅")
 llm = ChatOpenAI(
     base_url="https://api.groq.com/openai/v1",
     model="llama-3.1-8b-instant",
-    api_key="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",
     http_client=client
 )
 
